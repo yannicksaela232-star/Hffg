@@ -22,7 +22,7 @@ jobs:
       - name: Extrair o projeto da app
         run: |
           mkdir -p VIPUssd
-          unzip -o vipussd-chatgpt-app-v52.zip -d VIPUssd
+          unzip -o vipussd-chatgpt-app-v53.zip -d VIPUssd
 
       - name: Compilar o APK
         working-directory: VIPUssd
